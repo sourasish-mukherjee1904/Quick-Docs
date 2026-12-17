@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="quickdocs_window_background">#F4F2ED</color>
+    <color name="quickdocs_graphite">#25282D</color>
+    <color name="quickdocs_amber">#E6A23C</color>
+</resources>
